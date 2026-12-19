@@ -1,0 +1,5 @@
+(A or B) and (not A or C) and (not B or C) and (not C)
+2, 4: (not A)
+3, 4: (not B)
+1, 5: (B)
+6, 7: ()
